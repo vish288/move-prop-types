@@ -230,8 +230,8 @@ importers:
         specifier: ^1.1.0
         version: 1.1.0(rollup@4.71.1)
       '@semantic-release/commit-analyzer':
-        specifier: ^13.0.1
-        version: 13.0.1(semantic-release@26.0.3(supports-color@5.5.0))(supports-color@5.5.0)
+        specifier: ^14.0.0
+        version: 14.0.0(@semantic-release/core@1.0.0(supports-color@5.5.0))(supports-color@5.5.0)
       '@semantic-release/github':
         specifier: ^12.0.11
         version: 12.0.11(semantic-release@26.0.3(supports-color@5.5.0))(supports-color@5.5.0)
@@ -1308,12 +1308,6 @@ packages:
 
   '@sec-ant/readable-stream@0.4.1':
     resolution: {integrity: sha512-831qok9r2t8AlxLko40y2ebgSDhenenCatLVeW/uBtnHPyhHOvG0C7TvfgecV+wHzIm5KUICgzmVpWS+IMEAeg==}
-
-  '@semantic-release/commit-analyzer@13.0.1':
-    resolution: {integrity: sha512-wdnBPHKkr9HhNhXOhZD5a2LNl91+hs8CC2vsAVYxtZH3y0dV3wKn+uZSN61rdJQZ8EGxzWB3inWocBHV9+u/CQ==}
-    engines: {node: '>=20.8.1'}
-    peerDependencies:
-      semantic-release: '>=20.1.0'
 
   '@semantic-release/commit-analyzer@14.0.0':
     resolution: {integrity: sha512-AkO8OFLLCb3rYReJF0w7YP2h7KaIWk42dMsGQx8DM+iqYVRYst/CBfhprDFmAWiZYHfTbvdDYNI3M00o/7dcCQ==}
@@ -4480,20 +4474,6 @@ snapshots:
     optional: true
 
   '@sec-ant/readable-stream@0.4.1': {}
-
-  '@semantic-release/commit-analyzer@13.0.1(semantic-release@26.0.3(supports-color@5.5.0))(supports-color@5.5.0)':
-    dependencies:
-      conventional-changelog-angular: 8.3.1
-      conventional-changelog-writer: 8.4.0
-      conventional-commits-filter: 5.0.0
-      conventional-commits-parser: 6.4.0
-      debug: 4.4.3(supports-color@5.5.0)
-      import-from-esm: 2.0.0(supports-color@5.5.0)
-      lodash-es: 4.18.1
-      micromatch: 4.0.8
-      semantic-release: 26.0.3(supports-color@5.5.0)
-    transitivePeerDependencies:
-      - supports-color
 
   '@semantic-release/commit-analyzer@14.0.0(@semantic-release/core@1.0.0(supports-color@5.5.0))(supports-color@5.5.0)':
     dependencies:
